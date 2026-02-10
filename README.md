@@ -4,7 +4,7 @@ An interactive **pricing + demand simulator** built with React Typescript + Vite
 Users adjust the price of a product to visualize demand, revenue, and profit in real-time — complete with **market twist events** like a crash, new competition, or viral trend.
 
 ![Preview of app](./ptrx.png)
-🔗 Live Demo: [https://priceprofit.cleof.us](https://priceprofit.pages.dev)
+🔗 Live Demo: Comming soon...
 
 ---
 
